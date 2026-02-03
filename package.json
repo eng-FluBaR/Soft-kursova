@@ -1,0 +1,33 @@
+{
+  "name": "3d-printpro",
+  "version": "1.0.0",
+  "description": "Professional 3D Printing Service Platform",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && vercel --prod"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.43.0",
+    "bootstrap": "^5.3.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "terser": "^5.26.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "keywords": [
+    "3d-printing",
+    "supabase",
+    "vanilla-javascript",
+    "bootstrap",
+    "mpa"
+  ],
+  "author": "3D PrintPro Team",
+  "license": "MIT"
+}

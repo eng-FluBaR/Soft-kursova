@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D PrintPro - Професионално 3D принтиране</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./src/styles/variables.css">
+    <link rel="stylesheet" href="./src/styles/main.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="./index.html">
+                <span class="brand-icon">🖨️</span> 3D PrintPro
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#services">Услуги</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#portfolio">Портфолио</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">За нас</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-primary text-white ms-2" href="./pages/login.html">Вход</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section text-white text-center py-5">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-4">Поднесе вашите идеи до живот</h1>
+            <p class="lead mb-4">Професионално 3D принтиране с най-висока качество и точност</p>
+            <a href="./pages/register.html" class="btn btn-primary btn-lg me-3">Регистрирай се</a>
+            <a href="#portfolio" class="btn btn-outline-light btn-lg">Виж проекти</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Нашите услуги</h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card h-100">
+                        <div class="card-body">
+                            <div class="service-icon">🎨</div>
+                            <h5 class="card-title">Прототипизация</h5>
+                            <p class="card-text">Бързо и ефективно създаване на прототипи за вашите продукти.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card h-100">
+                        <div class="card-body">
+                            <div class="service-icon">⚙️</div>
+                            <h5 class="card-title">Технически детайли</h5>
+                            <p class="card-text">Висока точност и качество за функционални части.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card h-100">
+                        <div class="card-body">
+                            <div class="service-icon">🎁</div>
+                            <h5 class="card-title">Персонализирани изделия</h5>
+                            <p class="card-text">Уникални подаръци и декорации по ваш дизайн.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Портфолио</h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card portfolio-card">
+                        <div class="portfolio-image bg-secondary">
+                            <span class="placeholder-text">Проект 1</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Механични части</h5>
+                            <p class="card-text text-muted small">Функционални инженерни детайли</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card portfolio-card">
+                        <div class="portfolio-image bg-secondary">
+                            <span class="placeholder-text">Проект 2</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Декоративни елементи</h5>
+                            <p class="card-text text-muted small">Висока точност архитектурни модели</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card portfolio-card">
+                        <div class="portfolio-image bg-secondary">
+                            <span class="placeholder-text">Проект 3</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Персонализирани подаръци</h5>
+                            <p class="card-text text-muted small">Уникални дизайни по поръчка</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5">
+                <a href="./pages/register.html" class="btn btn-primary btn-lg">Поръчай проект</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">За 3D PrintPro</h2>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <p class="fs-5 mb-3">3D PrintPro е водеща компания в областта на професионалното 3D принтиране в България. Със смесица от опит и иновативни технологии, ние помагаме на предприятия и отделни лица да превърнат техните идеи в реалност.</p>
+                    <p class="fs-5 mb-3">Работим с най-современното оборудване и материали, гарантирайки максимално качество и точност в всеки проект.</p>
+                    <div class="row g-3 mt-4">
+                        <div class="col-sm-6">
+                            <div class="stat-box">
+                                <h3 class="text-primary">500+</h3>
+                                <p>Успешни проекти</p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="stat-box">
+                                <h3 class="text-primary">50+</h3>
+                                <p>Доволни клиенти</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <p>&copy; 2026 3D PrintPro. Всички права запазени.</p>
+            <small>Електронна поща: info@3dprintpro.bg | Телефон: +359 2 XXX XXXX</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
